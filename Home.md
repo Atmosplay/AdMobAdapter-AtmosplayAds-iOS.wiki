@@ -25,4 +25,4 @@ In the Admob dashboard, complete the following operations to set up the Custom S
 
 ## Create Mediation Group
 Select Mediation and click Create Mediation Group.
-<img src='resources/create_mediation_group.png'>
+<img src='resources/create_mediation_group1.png'>
