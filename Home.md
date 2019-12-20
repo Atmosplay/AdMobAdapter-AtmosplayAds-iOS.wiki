@@ -9,7 +9,7 @@ Before integrating the Atmosplay SDK via Admob, please follow the instructions b
 1. For Admob SDK integration instructions, please refer to Admob SDK integration documentation [Admob SDK integrate documentation](https://developers.google.com/admob/ios/quick-start).
 2. Please read the [document for publishers](https://github.com/Atmosplay/Help-Center-for-Monetization/blob/master/guides.md). there introduces how to create AppId, UnitId.
 
-# Install the Admob-Atmosplay-iOS Adapter using CocoaPods
+## Install the Admob-Atmosplay-iOS Adapter using CocoaPods
 - The simplest way to import the SDK into an iOS project is to use [CocoaPods](https://guides.cocoapods.org/using/getting-started). Open your project's Podfile and add this line to your app's target:
     ```ruby
     pod 'GoogleMobileAdsMediationAtmosplayAds'
