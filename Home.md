@@ -1,1 +1,28 @@
 Welcome to the AdMobAdapter-AtmosplayAds-iOS wiki!
+
+# OverView
+The following instructions apply to publishers looking to mediate their Admob inventory to the Atmosplay ad platform. This document provides instructions on how to integrate the Atmosplay SDK via Admob. The Atmosplay SDK provides ad formats including Interstitial, Banner and Rewarded Video.
+
+# Get Started
+Before integrating the Atmosplay SDK via Admob, please follow the instructions below:
+
+1. For Admob SDK integration instructions, please refer to Admob SDK integration documentation [Admob SDK integrate documentation](https://developers.google.com/admob/ios/quick-start).
+2. Please read the [document for publishers](https://github.com/Atmosplay/Help-Center-for-Monetization/blob/master/guides.md). there introduces how to create AppId, UnitId.
+
+# Install the Admob-Atmosplay-iOS Adapter using CocoaPods
+- The simplest way to import the SDK into an iOS project is to use [CocoaPods](https://guides.cocoapods.org/using/getting-started). Open your project's Podfile and add this line to your app's target:
+    ```ruby
+    pod 'GoogleMobileAdsMediationAtmosplayAds'
+    ```
+- Then from the command line run:
+    ```shell
+    pod install --repo-update
+    ```
+- Finally open your app's .xcworkspace file to launch Xcode. Use this file for all development on your app.
+
+# AdMob Configuration Guide
+In the Admob dashboard, complete the following operations to set up the Custom SDK Network.
+
+## Create Mediation Group
+Select Mediation and click Create Mediation Group.
+<img src='resources/create_mediation_group.png'>
