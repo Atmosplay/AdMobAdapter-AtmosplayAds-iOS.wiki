@@ -63,6 +63,7 @@ Select Mediation and click Create Mediation Group.
     ```json
       {"AppID":"YOUR_APP_ID","AdUnitID":"YOUR_ADUNIT_ID"}
     ```
+    
 # Test
 | Ad Format     | App_ID                               | Ad_Unit_id                           |
 | ------------- | ------------------------------------ | ------------------------------------ |
