@@ -58,3 +58,13 @@ Select Mediation and click Create Mediation Group.
 2. The parameters are in Json format. Please keep in mind that the parameters cannot contain spaces and is case sensitive. The parameters for each ad format can be found in the descriptions following this section.
 
 <img src='resources/add_custom_event_3.png'>
+
+    ```
+    {"AppID":"YOUR_APP_ID","AdUnitID":"YOUR_ADUNIT_ID"}
+    ```
+# Test
+| Ad Format     | App_ID                               | Ad_Unit_id                           |
+| ------------- | ------------------------------------ | ------------------------------------ |
+| RewardedVideo | A650AB0D-7BFC-2A81-3066-D3170947C3DA | BAE5DAAC-04A2-2591-D5B0-38FA846E45E7 |
+| Interstitial  | A650AB0D-7BFC-2A81-3066-D3170947C3DA | 0868EBC0-7768-40CA-4226-F9924221C8EB |
+| Banner        | A650AB0D-7BFC-2A81-3066-D3170947C3DA | A49521F3-339D-994F-FC80-F9C4170AA0CF |
