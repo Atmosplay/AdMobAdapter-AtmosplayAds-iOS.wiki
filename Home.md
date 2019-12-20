@@ -35,3 +35,26 @@ Select Mediation and click Create Mediation Group.
 3. When testing, you need to turn off the default optimizing setting for AdMob's ad source. Simultaneously, set Atmosplay's eCPM as the highest so that it is at the top of the mediation waterfall.
 
 <img src='resources/add_custom_event_2.png'>
+
+## Configure Class Name And Parameter
+1. For the Class Name, Please enter Atmosplay Adapter Class Name.
+    - Banner
+        ```
+        AtmosplayAdsBannerAdapter
+        ``` 
+    - Interstitial
+        ```
+        AtmosplayAdsInterstitialAdapter
+        ``` 
+    - RewardedVideo
+        ```
+        AtmosplayAdsRewardedVideoAdapter
+        ```  
+    - RewwardedVideo Legacy
+        ```
+        AtmosplayAdsRewardedVideoAdapterLegacy
+        ```  
+
+2. The parameters are in Json format. Please keep in mind that the parameters cannot contain spaces and is case sensitive. The parameters for each ad format can be found in the descriptions following this section.
+
+<img src='resources/add_custom_event_3.png'>
