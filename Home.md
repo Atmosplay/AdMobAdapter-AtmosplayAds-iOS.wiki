@@ -32,7 +32,6 @@ Select Mediation and click Create Mediation Group.
 <img src='resources/add_custom_event_1.png'>
 
 2. Fill in a label for the event.
-
 3. When testing, you need to turn off the default optimizing setting for AdMob's ad source. Simultaneously, set Atmosplay's eCPM as the highest so that it is at the top of the mediation waterfall.
 
 <img src='resources/add_custom_event_2.png'>
