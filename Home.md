@@ -59,6 +59,7 @@ Select Mediation and click Create Mediation Group.
 
 <img src='resources/add_custom_event_3.png'>
 
+    
     ```
     {"AppID":"YOUR_APP_ID","AdUnitID":"YOUR_ADUNIT_ID"}
     ```
