@@ -57,13 +57,12 @@ Select Mediation and click Create Mediation Group.
 
 2. The parameters are in Json format. Please keep in mind that the parameters cannot contain spaces and is case sensitive. The parameters for each ad format can be found in the descriptions following this section.
 
+```json
+{"AppID":"YOUR_APP_ID","AdUnitID":"YOUR_ADUNIT_ID"}
+```
+
 <img src='resources/add_custom_event_3.png'>
 
-    
-    ```json
-      {"AppID":"YOUR_APP_ID","AdUnitID":"YOUR_ADUNIT_ID"}
-    ```
-    
 # Test
 | Ad Format     | App_ID                               | Ad_Unit_id                           |
 | ------------- | ------------------------------------ | ------------------------------------ |
