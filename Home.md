@@ -25,4 +25,10 @@ In the Admob dashboard, complete the following operations to set up the Custom S
 
 ## Create Mediation Group
 Select Mediation and click Create Mediation Group.
-<img src='resources/create_mediation_group1.png'>
+<img src='resources/create_mediation_group.png'>
+
+## Add Custom Event
+1. Go to the Mediation group you just created and click Add custom event in the ad sources table.
+2. Fill in a label for the event.
+3. When testing, you need to turn off the default optimizing setting for AdMob's ad source. Simultaneously, set Atmosplay's eCPM as the highest so that it is at the top of the mediation waterfall.
+<img src='resources/add_custom_event_1.png'>
