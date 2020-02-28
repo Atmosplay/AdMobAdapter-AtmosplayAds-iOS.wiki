@@ -24,7 +24,7 @@ If you are using the Unity development environment, add the following code to th
 
 ```
 <iosPod name = "GoogleMobileAdsMediationAtmosplayAds" version = "3.0.1">
-     </ iosPod>
+</ iosPod>
 ```
 
 # AdMob Configuration Guide
