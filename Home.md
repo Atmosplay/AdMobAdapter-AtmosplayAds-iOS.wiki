@@ -22,10 +22,10 @@ Before integrating the Atmosplay SDK via Admob, please follow the instructions b
 
 If you are using the Unity development environment, add the following code to the `GoogleMobileAdsDependencies.xml` file.
 
-`` `
+```
 <iosPod name = "GoogleMobileAdsMediationAtmosplayAds" version = "3.0.1">
      </ iosPod>
-`` `
+```
 
 # AdMob Configuration Guide
 In the Admob dashboard, complete the following operations to set up the Custom SDK Network.
